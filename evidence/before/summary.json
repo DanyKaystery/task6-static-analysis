@@ -1,0 +1,87 @@
+[
+  {
+    "check": "01_black",
+    "arguments": [
+      "black",
+      "--check",
+      "--diff",
+      "src",
+      "tests"
+    ],
+    "exit_code": 123
+  },
+  {
+    "check": "02_flake8",
+    "arguments": [
+      "flake8",
+      "src",
+      "--extend-ignore=CCR001"
+    ],
+    "exit_code": 1
+  },
+  {
+    "check": "03_complexity",
+    "arguments": [
+      "flake8",
+      "src",
+      "--max-cognitive-complexity=7",
+      "--select=CCR001"
+    ],
+    "exit_code": 1
+  },
+  {
+    "check": "04_pyrefly",
+    "arguments": [
+      "pyrefly",
+      "check",
+      "--config",
+      "pyrefly.toml",
+      "--python-interpreter-path",
+      "C:\\Users\\User\\Desktop\\hse-agents-intensive-2026\\tmp\\task6_venv\\Scripts\\python.exe"
+    ],
+    "exit_code": 1
+  },
+  {
+    "check": "05_vulture",
+    "arguments": [
+      "vulture",
+      "src"
+    ],
+    "exit_code": 3
+  },
+  {
+    "check": "06_bandit",
+    "arguments": [
+      "bandit",
+      "-r",
+      "src"
+    ],
+    "exit_code": 1
+  },
+  {
+    "check": "07_pytest",
+    "arguments": [
+      "pytest",
+      "-q"
+    ],
+    "exit_code": 2
+  },
+  {
+    "check": "08_vulture_tests",
+    "arguments": [
+      "vulture",
+      "src",
+      "tests"
+    ],
+    "exit_code": 3
+  },
+  {
+    "check": "09_bandit_tests",
+    "arguments": [
+      "bandit",
+      "-r",
+      "tests"
+    ],
+    "exit_code": 1
+  }
+]

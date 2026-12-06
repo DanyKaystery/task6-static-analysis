@@ -1,0 +1,109 @@
+Command: python -m pytest -q
+Exit code: 2
+Elapsed seconds: 0.562
+
+
+=================================== ERRORS ====================================
+_______ ERROR collecting tests/ru/hse/client/TestServerClientSystem.py ________
+..\task6_venv\Lib\site-packages\_pytest\python.py:520: in importtestmodule
+    mod = import_path(
+..\task6_venv\Lib\site-packages\_pytest\pathlib.py:584: in import_path
+    importlib.import_module(module_name)
+..\..\..\..\AppData\Local\Programs\Python\Python312\Lib\importlib\__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+<frozen importlib._bootstrap>:1387: in _gcd_import
+    ???
+<frozen importlib._bootstrap>:1360: in _find_and_load
+    ???
+<frozen importlib._bootstrap>:1331: in _find_and_load_unlocked
+    ???
+<frozen importlib._bootstrap>:935: in _load_unlocked
+    ???
+..\task6_venv\Lib\site-packages\_pytest\assertion\rewrite.py:178: in exec_module
+    exec(co, module.__dict__)
+tests\ru\hse\client\TestServerClientSystem.py:9: in <module>
+    from ru.hse.client.Client import Client
+src\ru\hse\client\Client.py:3: in <module>
+    from ru.hse.client.AccountManager import AccountManager
+E     File "C:\Users\User\Desktop\hse-agents-intensive-2026\tmp\task6_baseline\src\ru\hse\client\AccountManager.py", line 117
+E       def call_login(self, login: str, password: str) -> OperationResponse:
+E                                                                            ^
+E   IndentationError: unindent does not match any outer indentation level
+__ ERROR collecting tests/ru/hse/client/TestServerlessAccountManagerAuth.py ___
+..\task6_venv\Lib\site-packages\_pytest\python.py:520: in importtestmodule
+    mod = import_path(
+..\task6_venv\Lib\site-packages\_pytest\pathlib.py:584: in import_path
+    importlib.import_module(module_name)
+..\..\..\..\AppData\Local\Programs\Python\Python312\Lib\importlib\__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+<frozen importlib._bootstrap>:1387: in _gcd_import
+    ???
+<frozen importlib._bootstrap>:1360: in _find_and_load
+    ???
+<frozen importlib._bootstrap>:1331: in _find_and_load_unlocked
+    ???
+<frozen importlib._bootstrap>:935: in _load_unlocked
+    ???
+..\task6_venv\Lib\site-packages\_pytest\assertion\rewrite.py:178: in exec_module
+    exec(co, module.__dict__)
+tests\ru\hse\client\TestServerlessAccountManagerAuth.py:6: in <module>
+    from ru.hse.client.AccountManager import AccountManager
+E     File "C:\Users\User\Desktop\hse-agents-intensive-2026\tmp\task6_baseline\src\ru\hse\client\AccountManager.py", line 117
+E       def call_login(self, login: str, password: str) -> OperationResponse:
+E                                                                            ^
+E   IndentationError: unindent does not match any outer indentation level
+_ ERROR collecting tests/ru/hse/client/TestServerlessClientIntegrationAuth.py _
+..\task6_venv\Lib\site-packages\_pytest\python.py:520: in importtestmodule
+    mod = import_path(
+..\task6_venv\Lib\site-packages\_pytest\pathlib.py:584: in import_path
+    importlib.import_module(module_name)
+..\..\..\..\AppData\Local\Programs\Python\Python312\Lib\importlib\__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+<frozen importlib._bootstrap>:1387: in _gcd_import
+    ???
+<frozen importlib._bootstrap>:1360: in _find_and_load
+    ???
+<frozen importlib._bootstrap>:1331: in _find_and_load_unlocked
+    ???
+<frozen importlib._bootstrap>:935: in _load_unlocked
+    ???
+..\task6_venv\Lib\site-packages\_pytest\assertion\rewrite.py:178: in exec_module
+    exec(co, module.__dict__)
+tests\ru\hse\client\TestServerlessClientIntegrationAuth.py:8: in <module>
+    from ru.hse.client.AccountManager import AccountManager
+E     File "C:\Users\User\Desktop\hse-agents-intensive-2026\tmp\task6_baseline\src\ru\hse\client\AccountManager.py", line 117
+E       def call_login(self, login: str, password: str) -> OperationResponse:
+E                                                                            ^
+E   IndentationError: unindent does not match any outer indentation level
+_ ERROR collecting tests/ru/hse/client/TestServerlessClientIntegrationData.py _
+..\task6_venv\Lib\site-packages\_pytest\python.py:520: in importtestmodule
+    mod = import_path(
+..\task6_venv\Lib\site-packages\_pytest\pathlib.py:584: in import_path
+    importlib.import_module(module_name)
+..\..\..\..\AppData\Local\Programs\Python\Python312\Lib\importlib\__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+<frozen importlib._bootstrap>:1387: in _gcd_import
+    ???
+<frozen importlib._bootstrap>:1360: in _find_and_load
+    ???
+<frozen importlib._bootstrap>:1331: in _find_and_load_unlocked
+    ???
+<frozen importlib._bootstrap>:935: in _load_unlocked
+    ???
+..\task6_venv\Lib\site-packages\_pytest\assertion\rewrite.py:178: in exec_module
+    exec(co, module.__dict__)
+tests\ru\hse\client\TestServerlessClientIntegrationData.py:6: in <module>
+    from ru.hse.client.Client import Client
+src\ru\hse\client\Client.py:3: in <module>
+    from ru.hse.client.AccountManager import AccountManager
+E     File "C:\Users\User\Desktop\hse-agents-intensive-2026\tmp\task6_baseline\src\ru\hse\client\AccountManager.py", line 117
+E       def call_login(self, login: str, password: str) -> OperationResponse:
+E                                                                            ^
+E   IndentationError: unindent does not match any outer indentation level
+=========================== short test summary info ===========================
+ERROR tests/ru/hse/client/TestServerClientSystem.py
+ERROR tests/ru/hse/client/TestServerlessAccountManagerAuth.py
+ERROR tests/ru/hse/client/TestServerlessClientIntegrationAuth.py
+ERROR tests/ru/hse/client/TestServerlessClientIntegrationData.py
+!!!!!!!!!!!!!!!!!!! Interrupted: 4 errors during collection !!!!!!!!!!!!!!!!!!!
+4 errors in 0.25s

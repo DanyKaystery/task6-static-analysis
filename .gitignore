@@ -1,0 +1,11 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.idea/
+.coverage
+htmlcov/
+reports/
+server/accounts.*
+server/server-data-*/
